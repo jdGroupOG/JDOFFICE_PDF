@@ -1,0 +1,5 @@
+The directory `/jdoffice_pdftool/jdoffice_pdftool/app/src/main/assets/tessdata` is intended to contain Tesseract OCR data files. Since this is a directory and not a file, it does not contain any specific contents. However, you may want to include the necessary Tesseract language files for OCR functionality.
+
+Here is a comment indicating that this directory is intentionally left blank for now:
+
+# This directory is intentionally left blank. Please add Tesseract OCR data files as needed.

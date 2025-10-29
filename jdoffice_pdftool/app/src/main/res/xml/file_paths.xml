@@ -1,0 +1,7 @@
+<resources>
+    <paths>
+        <path name="external_files" path="." />
+        <path name="pdf_files" path="pdfs/" />
+        <path name="images" path="images/" />
+    </paths>
+</resources>

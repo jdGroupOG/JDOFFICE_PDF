@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">JDOffice PDF Tool</string>
+    <string name="merge_pdf">Merge PDF</string>
+    <string name="split_pdf">Split PDF</string>
+    <string name="compress_pdf">Compress PDF</string>
+    <string name="pdf_to_word">PDF to Word</string>
+    <string name="pdf_to_powerpoint">PDF to PowerPoint</string>
+    <string name="pdf_to_excel">PDF to Excel</string>
+    <string name="word_to_pdf">Word to PDF</string>
+    <string name="powerpoint_to_pdf">PowerPoint to PDF</string>
+    <string name="excel_to_pdf">Excel to PDF</string>
+    <string name="edit_pdf">Edit PDF</string>
+    <string name="pdf_to_jpg">PDF to JPG</string>
+    <string name="jpg_to_pdf">JPG to PDF</string>
+    <string name="sign_pdf">Sign PDF</string>
+    <string name="watermark_pdf">Watermark PDF</string>
+    <string name="rotate_pdf">Rotate PDF</string>
+    <string name="html_to_pdf">HTML to PDF</string>
+    <string name="unlock_pdf">Unlock PDF</string>
+    <string name="protect_pdf">Protect PDF</string>
+    <string name="organize_pdf">Organize PDF</string>
+    <string name="pdf_to_pdfa">PDF to PDF/A</string>
+    <string name="repair_pdf">Repair PDF</string>
+    <string name="add_page_numbers">Add Page Numbers</string>
+    <string name="scan_to_pdf">Scan to PDF</string>
+    <string name="ocr_pdf">OCR PDF</string>
+    <string name="compare_pdf">Compare PDF</string>
+    <string name="redact_pdf">Redact PDF</string>
+    <string name="crop_pdf">Crop PDF</string>
+    <string name="error_occurred">An error occurred. Please try again.</string>
+    <string name="operation_successful">Operation completed successfully.</string>
+    <string name="select_file">Select a file</string>
+    <string name="no_files_selected">No files selected.</string>
+</resources>

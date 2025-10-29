@@ -1,0 +1,159 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:id="@+id/titleTextView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/app_name"
+        android:textSize="24sp"
+        android:layout_gravity="center"
+        android:padding="16dp"/>
+
+    <ProgressBar
+        android:id="@+id/progressBar"
+        style="?android:attr/progressBarStyleLarge"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_gravity="center"
+        android:visibility="gone"/>
+
+    <TextView
+        android:id="@+id/tvStatus"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Status: idle"
+        android:padding="8dp" />
+
+    <Button
+        android:id="@+id/mergeButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/merge_pdf"
+        android:layout_margin="8dp"/>
+
+    <Button
+        android:id="@+id/splitButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/split_pdf"
+        android:layout_margin="8dp"/>
+
+    <Button
+        android:id="@+id/compressButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/compress_pdf"
+        android:layout_margin="8dp"/>
+
+    <Button
+        android:id="@+id/convertButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/convert_pdf"
+        android:layout_margin="8dp"/>
+
+    <Button
+        android:id="@+id/editButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/edit_pdf"
+        android:layout_margin="8dp"/>
+
+    <Button
+        android:id="@+id/signButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/sign_pdf"
+        android:layout_margin="8dp"/>
+
+    <Button
+        android:id="@+id/watermarkButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/watermark_pdf"
+        android:layout_margin="8dp"/>
+
+    <Button
+        android:id="@+id/rotateButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/rotate_pdf"
+        android:layout_margin="8dp"/>
+
+    <Button
+        android:id="@+id/unlockButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/unlock_pdf"
+        android:layout_margin="8dp"/>
+
+    <Button
+        android:id="@+id/protectButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/protect_pdf"
+        android:layout_margin="8dp"/>
+
+    <Button
+        android:id="@+id/organizeButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/organize_pdf"
+        android:layout_margin="8dp"/>
+
+    <Button
+        android:id="@+id/repairButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/repair_pdf"
+        android:layout_margin="8dp"/>
+
+    <Button
+        android:id="@+id/pageNumbersButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/page_numbers_pdf"
+        android:layout_margin="8dp"/>
+
+    <Button
+        android:id="@+id/scanButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/scan_pdf"
+        android:layout_margin="8dp"/>
+
+    <Button
+        android:id="@+id/ocrButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/ocr_pdf"
+        android:layout_margin="8dp"/>
+
+    <Button
+        android:id="@+id/compareButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/compare_pdf"
+        android:layout_margin="8dp"/>
+
+    <Button
+        android:id="@+id/redactButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/redact_pdf"
+        android:layout_margin="8dp"/>
+
+    <Button
+        android:id="@+id/cropButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/crop_pdf"
+        android:layout_margin="8dp"/>
+
+</LinearLayout>
